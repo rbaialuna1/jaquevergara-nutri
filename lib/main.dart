@@ -1,7 +1,15 @@
+import 'dart:js_interop';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import 'package:flutter/semantics.dart';
+
+@JS('window.open')
+external void abrirUrl(String url, String destino);
+
+final whatsappUrl = Uri.https('wa.me', '/5511972139483', {
+  'text': 'Olá, Jaqueline! Vim pelo seu perfil e gostaria de agendar uma consulta.',
+}).toString();
 
 void main() {
   runApp(const App());
@@ -745,8 +753,8 @@ class CtaBar extends StatefulWidget {
 class _CtaBarState extends State<CtaBar> {
   bool _down = false;
 
-  /// Próxima etapa: abrir o link do WhatsApp aqui.
-  void _agendar() {}
+  // Mesma aba: navegadores dentro de redes sociais costumam bloquear pop-ups.
+  void _agendar() => abrirUrl(whatsappUrl, '_self');
 
   @override
   Widget build(BuildContext context) => Container(

@@ -14,8 +14,8 @@ Gerar a versão final (fica em build/web):
 - Títulos: Cormorant Garamond · Textos: Montserrat
 - Logos com fundo transparente: assets/img/
 
-## Próxima etapa
-Ligar o botão ao WhatsApp no método `_agendar()` de lib/main.dart.
+## WhatsApp
+Número e mensagem do botão: `whatsappUrl`, em lib/main.dart.
 
 ## Publicação
 https://rbaialuna1.github.io/jaquevergara-nutri/ (GitHub Pages, branch gh-pages)
