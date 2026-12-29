@@ -7,9 +7,10 @@ import 'package:flutter/semantics.dart';
 @JS('window.open')
 external void abrirUrl(String url, String destino);
 
-final whatsappUrl = Uri.https('wa.me', '/5511972139483', {
-  'text': 'Olá, Jaqueline! Vim pelo seu perfil e gostaria de agendar uma consulta.',
-}).toString();
+const _mensagem =
+    'Olá, Jaqueline! Vim pelo seu perfil e gostaria de agendar uma consulta.';
+final whatsappUrl =
+    'https://wa.me/5511972139483?text=${Uri.encodeComponent(_mensagem)}';
 
 void main() {
   runApp(const App());
