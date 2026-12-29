@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Nutrição clínica integrativa em Jundiaí/SP e online. Agende sua consulta.">
+  <meta name="theme-color" content="#FBF8F2">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Jaque Nutri">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="manifest" href="manifest.json">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jaqueline Vergara · Nutricionista">
+  <meta property="og:description" content="Nutrição clínica integrativa em Jundiaí/SP e online.">
+  <meta property="og:url" content="https://rbaialuna1.github.io/jaquevergara-nutri/">
+  <meta property="og:image" content="https://rbaialuna1.github.io/jaquevergara-nutri/icons/Icon-512.png">
+  <title>Jaqueline Vergara · Nutricionista</title>
+  <style>
+    body { margin: 0; background: #FBF8F2; }
+    #splash { position: fixed; inset: 0; display: grid; place-items: center; pointer-events: none; }
+    #splash img { width: 190px; animation: pulsa 1.6s ease-in-out infinite alternate; }
+    @keyframes pulsa { from { opacity: .55 } to { opacity: 1 } }
+    @media (prefers-reduced-motion: reduce) { #splash img { animation: none } }
+  </style>
+</head>
+<body>
+  <div id="splash"><img src="splash.png" alt="Jaqueline Vergara, nutricionista"></div>
+  <script>
+    addEventListener('flutter-first-frame', () => document.getElementById('splash').remove());
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
